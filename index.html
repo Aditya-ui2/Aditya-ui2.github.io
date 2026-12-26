@@ -3,18 +3,92 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HydroCare — Daily Water & Organ Hydration</title>
+  <title>Techsemble — Mobile Apps & Utilities</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #262A27; color: #F8FAF7; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; }
-    .card { max-width: 460px; padding: 32px; background: #393E3A; border-radius: 24px; border: 1px solid rgba(196,255,26,0.3); text-align: center; }
-    h1 { color: #C4FF1A; margin-top: 0; }
-    p { color: #D5DBD5; line-height: 1.5; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #F2F2F2;
+      color: #0A0A0A;
+      margin: 0;
+      padding: 32px 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .wrap { width: 100%; max-width: 680px; }
+    header { margin-bottom: 24px; }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      color: #737373;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.5px; }
+    .sub { margin: 0; color: #525252; line-height: 1.5; font-size: 15px; }
+    .grid { display: grid; gap: 16px; margin-top: 24px; }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #E2E2E2;
+      border-radius: 20px;
+      padding: 22px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 19px; }
+    .card p { margin: 0 0 14px; color: #525252; line-height: 1.5; font-size: 14px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #0A0A0A;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .btn-outline {
+      background: #F2F2F2;
+      color: #0A0A0A;
+      border: 1px solid #D4D4D4;
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: #737373;
+    }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>HydroCare</h1>
-    <p>Track daily water intake, smart 2-hour alerts, and body organ hydration.</p>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">TECHSEMBLE STUDIO</div>
+      <h1>Official Developer Website</h1>
+      <p class="sub">Fast, clean mobile transit and utility applications for Android &amp; iOS. Support: <a href="mailto:support@techsemble.com" style="color:#0A0A0A;">support@techsemble.com</a></p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Hong Kong Metro Guide</h2>
+        <p>Interactive MTR &amp; Airport Express route planner, official Octopus &amp; single-journey fares, interchange directions, and station exits across all 10 active lines and 97 stations.</p>
+        <div class="links">
+          <a class="btn" href="https://aditya-ui2.github.io/hongkong-metro-privacy/">Privacy Policy</a>
+          <a class="btn btn-outline" href="/app-ads.txt">app-ads.txt</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>HydroCare — Daily Water &amp; Organ Hydration</h2>
+        <p>Track daily water intake, smart 2-hour hydration reminders, and daily hydration goals.</p>
+        <div class="links">
+          <a class="btn btn-outline" href="/app-ads.txt">app-ads.txt</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 Techsemble &middot; Authorized ad seller verification hosted at <code>/app-ads.txt</code>.
+    </footer>
   </div>
 </body>
 </html>
